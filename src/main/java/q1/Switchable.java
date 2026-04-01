@@ -4,4 +4,6 @@ package q1;
 
 
 public interface Switchable {
+    public static void turnOn(){return;}
+    public static void turnOff(){return;}
 }

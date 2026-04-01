@@ -11,14 +11,14 @@ import static org.junit.jupiter.api.Assertions.*;
 class SmartDeviceTest {
 
     @Test
-    void light_test() {
+    void light_test() implements Switchable{
         SmartLight light = new SmartLight();
         assertDoesNotThrow(light::turnOn);
         assertFalse(light instanceof MusicPlayable);
     }
 
     @Test
-    void speaker_test() {
+    void speaker_test() implements MusicPlayable implements Switchable {
         SmartSpeaker s = new SmartSpeaker();
         assertTrue(s instanceof MusicPlayable);
     }

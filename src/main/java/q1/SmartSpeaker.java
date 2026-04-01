@@ -7,7 +7,12 @@ public class SmartSpeaker extends Device {
     public void playMusic() {
         System.out.println("Playing music...");
     }
-
+    public void turnOff(){
+        System.out.printf("Turning off  ...");
+    }
+    public void  turnOn(){
+        System.out.printf("Turning on  ...");
+    }
     // TODO:
     // 1. Apply ISP:
     //    - This class should support:
